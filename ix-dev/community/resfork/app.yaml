@@ -1,8 +1,8 @@
-app_version: 0.7.0
+app_version: 0.8.0
 capabilities: []
 categories:
 - productivity
-changelog_url: https://github.com/CraZyP-industries/resfork/blob/v0.7.0/CHANGELOG.md
+changelog_url: https://github.com/CraZyP-industries/resfork/blob/v0.8.0/CHANGELOG.md
 date_added: '2026-12-30'
 description: Browse and manage classic Mac OS files, resource forks, and Type/Creator
   codes on a NAS share.
