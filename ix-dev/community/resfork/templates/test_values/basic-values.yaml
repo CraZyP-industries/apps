@@ -1,0 +1,26 @@
+resources:
+  limits:
+    cpus: 1.0
+    memory: 512
+resfork:
+  read_only: true
+  auth_token: local-test-only-not-a-secret
+  backend: xattr
+  watch_folder: ''
+  mdns: false
+run_as:
+  user: 568
+  group: 568
+network:
+  host_network: false
+  web_port:
+    bind_mode: published
+    port_number: 38480
+ix_volumes:
+  share: /opt/tests/mnt/share
+storage:
+  share:
+    type: ix_volume
+    ix_volume_config:
+      dataset_name: share
+      create_host_path: true
