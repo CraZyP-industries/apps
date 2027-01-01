@@ -1,7 +1,7 @@
 images:
   image:
     repository: ghcr.io/crazyp-industries/resfork
-    tag: 0.8.1@sha256:52588aeb1d61ba3e72775978372585efad4a485ef5aa146da03b9e7533a749a5
+    tag: 0.9.0@sha256:793e08cc4d93b55e7e015001977158a261c816f73497da6ee5fba6a67a8df174
   container_utils_image:
     repository: ghcr.io/truenas/containers/container-utils
     tag: 1.1.2@sha256:6ddfdc314af9d18cfacb836ad266ef0ed91fecaa3686b20be72e464972860c08
